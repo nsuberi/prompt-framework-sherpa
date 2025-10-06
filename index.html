@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>CRAFT Prompt Sherpa</title>
+    <meta name="description" content="Analyze any prompt into CRAFT: Context, Request, Actions, Frame, Template." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <div class="brand">
+          <span class="sherpa-icon" role="img" aria-label="Sherpa guide">🧗</span>
+          <div class="brand-text">
+            <h1>CRAFT Prompt Sherpa</h1>
+            <p class="tagline">Guiding your prompts up the mountain</p>
+          </div>
+        </div>
+        <nav class="legend" aria-label="CRAFT legend">
+          <span class="chip chip-c" title="Context">C</span>
+          <span class="chip chip-r" title="Request">R</span>
+          <span class="chip chip-a" title="Actions">A</span>
+          <span class="chip chip-f" title="Frame">F</span>
+          <span class="chip chip-t" title="Template">T</span>
+        </nav>
+      </header>
+
+      <main class="layout">
+        <section class="panel input-panel" aria-labelledby="prompt-label">
+          <div class="panel-header">
+            <h2 id="prompt-label">Your Prompt</h2>
+          </div>
+          <div class="panel-body">
+            <label class="visually-hidden" for="promptText">Enter your prompt</label>
+            <textarea id="promptText" placeholder="Paste or write your prompt here..."></textarea>
+          </div>
+          <div class="panel-actions">
+            <button id="analyzeBtn" class="btn primary">Analyze with CRAFT</button>
+            <button id="clearBtn" class="btn secondary" type="button">Clear</button>
+            <button id="exampleBtn" class="btn ghost" type="button">Load Example</button>
+          </div>
+        </section>
+
+        <section class="panel output-panel" aria-labelledby="results-label">
+          <div class="panel-header">
+            <h2 id="results-label">Dissection</h2>
+          </div>
+          <div id="results" class="panel-body" aria-live="polite">
+            <div class="empty-state">
+              <p>Enter a prompt and click <strong>Analyze with CRAFT</strong>.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <p>
+          Background photo by <a href="https://unsplash.com/photos/af3ef285b470" target="_blank" rel="noreferrer noopener">Unsplash</a> · Built for local testing on <code>localhost</code>
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
